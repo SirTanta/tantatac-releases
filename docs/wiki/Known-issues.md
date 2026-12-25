@@ -1,6 +1,6 @@
 # Known issues
 
-- Only for XI Forever Offline v0.5.0.
+- For XI Forever Offline v0.5.0 and v0.5.7 (TO CONFIRM). Tactician has not run on a v0.5.7 server or in that game yet. I compared the server's files: what it uses is there and unchanged, and the files behind the advice are the same.
 - The lines need GambitsRevamped 0.2.5 or newer. Without it you get advice only, and the tab says so.
 - Only **New** mates get lines and Talk answers.
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.

@@ -2,9 +2,9 @@
 
 **Knows what you are fighting and builds the gambits for it.**
 
-A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.2.12, an alpha. The download is not public yet.
+For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. A free, unofficial add-on of TantaSuite. Version 0.2.13, an alpha. The download is not public yet.
 
-> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.12. An earlier one, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. 0.2.12 adds three small fixes, tested offline only so far. I have not played either in the game yet.
+> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.13, and I have not played it in the game yet. 0.2.10 passed its tests on a test server of XI Forever v0.5.0 without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. What came after it was tested offline only. On v0.5.7 nothing of it has run yet: I only compared the server's files.
 
 ![A fight: what the monster is weak to, Use these puts five lines into GambitsRevamped, Take them out takes them back](docs/media/tactician-lines.gif)
 
@@ -15,6 +15,21 @@ A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Versi
 Tactician is a tab in the TantaSuite window. It reads the monster you target and shows what that monster is weak to and what it resists. With GambitsRevamped it offers lines for your mates for this one fight, and takes them out again after it. It also lets your mates and the people around you answer when you talk to them. Your own character is never moved, and your own lines in GambitsRevamped are never changed.
 
 In the setup it is called **TantaTac**, in the game its tab is called **Tactician**.
+
+## Your first lines
+
+You need GambitsRevamped, and at least one mate you gave to it with **Activate**. A mate who casts spells is best. Choose an easy monster.
+
+1. Press the small **TantaSuite** button, or type `/suite`, and choose the tab **Tactician**. **Mode** stands on **Suggest**.
+2. Attack the monster with your squad, and keep it as your target. After a few seconds its name stands there, and under **For this fight** stand lines for your mates.
+3. Press **Use these**. The lines that went in turn blue.
+4. Win the fight. The lines are gone by themselves.
+
+![Use these puts the lines in, Take them out takes them back](docs/media/tactician-lines.gif)
+
+*A drawing with a made-up squad and fight, not a picture from the game.*
+
+No lines? Not every monster and mate gives one. If a line says "not run by Gambits", that mate is not **Active** in GambitsRevamped yet. To stop it, press **Take them out**, or set **Mode** to **Off**.
 
 ## Why
 
@@ -37,7 +52,7 @@ Every window, each with a moving picture: [the wiki](https://github.com/SirTanta
 
 ## What you need
 
-- XI Forever Offline v0.5.0, both the game and the server, on Windows. The setup does not install on another version.
+- XI Forever Offline v0.5.0 or v0.5.7 (TO CONFIRM), both the game and the server, on Windows. The setup does not install on another version.
 - TantaSuite 0.1.7. This add-on is a tab in its window and does not run without it.
 - New squad mates.
 - GambitsRevamped 0.2.5 or newer, if you want the lines. TantaSuite 0.1.7 has a newer one. In the window its tab is called **Gambits**, and the messages say Gambits too. Both mean GambitsRevamped, not XI Forever's own Gambits.
@@ -62,7 +77,7 @@ More: [Install](https://github.com/SirTanta/tantatac-releases/wiki/Install).
 
 ## Known limits
 
-- Only for XI Forever Offline v0.5.0.
+- For XI Forever Offline v0.5.0 and v0.5.7 (TO CONFIRM). Tactician has not run on a v0.5.7 server or in that game yet. I compared the server's files: what it uses is there and unchanged, and the files behind the advice are the same.
 - The lines need GambitsRevamped 0.2.5 or newer. Without it you get advice only, and the tab says so.
 - Only **New** mates get lines and Talk answers.
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.

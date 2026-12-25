@@ -1,5 +1,10 @@
 # Changes
 
+## 0.2.13 for XI Forever v0.5.0 and v0.5.7 (TO CONFIRM)
+
+- This version does the same as 0.2.12. Only comments inside its files are shorter.
+- Its files were compared with XI Forever v0.5.7 too: what Tactician uses on the server is there and unchanged. It has not run there yet.
+
 ## 0.2.12 for XI Forever v0.5.0
 
 - With Ollama on this PC: an answer with accents, curved quotes, long dashes or the three-dot sign is said now, in plain letters ("café" becomes "cafe"). Before, most such answers were thrown away. An answer with a sign the game's chat cannot show is still not used, and you get the written line.

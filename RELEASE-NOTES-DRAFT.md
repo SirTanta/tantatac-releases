@@ -1,4 +1,4 @@
-# Tactician (TantaTac) 0.2.12 (alpha)
+# Tactician (TantaTac) 0.2.13 (alpha, pre-release)
 
 Tactician is a tab in the TantaSuite window. It reads the monster you target and shows what that monster is weak to and what it resists. With GambitsRevamped it offers lines for your mates for this one fight, and takes them out again after it. It also lets your mates and the people around you answer when you talk to them. Your own character is never moved, and your own lines in GambitsRevamped are never changed.
 
@@ -6,9 +6,9 @@ In the setup it is called **TantaTac**, in the game its tab is called **Tacticia
 
 The lines go to **GambitsRevamped**. In the window its tab is called **Gambits**, and the messages say Gambits too. Both mean GambitsRevamped, not XI Forever's own Gambits.
 
-For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. TO CONFIRM: date, file name and SHA-256.
+For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. TO CONFIRM: the TantaSuite package it comes in, date, file name and SHA-256.
 
-> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.12. An earlier one, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. 0.2.12 adds three small fixes, tested offline only so far. I have not played either in the game yet.
+> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.13, and I have not played it in the game yet. 0.2.10 passed its tests on a test server of XI Forever v0.5.0 without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. What came after it was tested offline only. On v0.5.7 nothing of it has run yet: I only compared the server's files.
 
 ![Talk is switched on, three mates answer with their numbers, and Talk is switched off again](docs/media/tactician-talk.gif)
 
@@ -16,7 +16,7 @@ For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. TO CONFIRM: date, file name 
 
 ## Everything it does
 
-This is the first release, so here is the whole list. The last column says where each thing has been tried. **Game** means I saw it in my own game, with an earlier test build. **Server** means it passed on a test server without the game window, with 0.2.6. **Pretend** means only in my offline tests, with a pretend game.
+This is the first release, so here is the whole list. The last column says where each thing has been tried. **Game** means I saw it in my own game, with an earlier test build. **Server** means it passed on a test server without the game window, with 0.2.6 and again with 0.2.10, on XI Forever v0.5.0. **Pretend** means only in my offline tests, with a pretend game.
 
 ### The monster
 
@@ -66,7 +66,7 @@ This is the first release, so here is the whole list. The last column says where
 
 ## Everything that changed since 0.2.1
 
-0.2.1 is the test build I had in my own game. The versions between it and this one were 0.2.2, 0.2.3, 0.2.4 and 0.2.6. There is no 0.2.5 and no 0.2.7 to 0.2.9.
+0.2.1 is the test build I had in my own game. The versions between it and this one were 0.2.2, 0.2.3, 0.2.4, 0.2.6, 0.2.10 and 0.2.12. There is no 0.2.5, no 0.2.7 to 0.2.9 and no 0.2.11.
 
 ### New
 
@@ -78,6 +78,8 @@ This is the first release, so here is the whole list. The last column says where
 
 ### Changed
 
+- **XI Forever v0.5.7 (TO CONFIRM)** is meant to work beside v0.5.0. The files behind the advice are the same in both. (0.2.13)
+- **Shorter comments** inside the files. Nothing else is new against 0.2.12. (0.2.13)
 - **Skillchain call-outs name two of your mates.** You are named only when no two mates can make a chain that pays. They also come with the gambit lines off, as long as Advice is on. (0.2.3)
 - **A tank mate closes a chain** only when nobody else can. (0.2.3)
 - **Every page inside the tab is titled like the tab,** for example "Tactician - Talk". (0.2.3)
@@ -107,6 +109,8 @@ This is the first release, so here is the whole list. The last column says where
 ## Not tried yet
 
 - This version has not been played in the game at all.
+- XI Forever v0.5.7. Tactician has not run on a v0.5.7 server or in that game. I compared the server's files only.
+- On v0.5.7: the chat of others and NPC lines in Conversations, and squad chat after a logout.
 - The clicks in the window. On the test server the lines went in and out without a window.
 - Whether a line changes what a mate would have cast anyway. On the test server a mate cast Stone with a Stone line in, but the monster was weak to earth, so they may have picked it by themselves.
 - Squad chat that comes back when you unload the add-on in the game. If your mates stay quiet, type `!squad chat on`.
@@ -115,7 +119,7 @@ This is the first release, so here is the whole list. The last column says where
 
 ## Known limits
 
-- Only for XI Forever Offline v0.5.0.
+- For XI Forever Offline v0.5.0 and v0.5.7 (TO CONFIRM). Tactician has not run on a v0.5.7 server or in that game yet. I compared the server's files: what it uses is there and unchanged, and the files behind the advice are the same.
 - The lines need GambitsRevamped 0.2.5 or newer. Without it you get advice only, and the tab says so.
 - Only **New** mates get lines and Talk answers.
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.

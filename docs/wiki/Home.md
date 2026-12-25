@@ -1,8 +1,8 @@
 # Tactician (TantaTac)
 
-**Knows what you are fighting and builds the gambits for it.** Version 0.2.12, for XI Forever Offline v0.5.0.
+**Knows what you are fighting and builds the gambits for it.** Version 0.2.13. For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**.
 
-> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.12. An earlier one, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. 0.2.12 adds three small fixes, tested offline only so far. I have not played either in the game yet.
+> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.13, and I have not played it in the game yet. 0.2.10 passed its tests on a test server of XI Forever v0.5.0 without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. What came after it was tested offline only. On v0.5.7 nothing of it has run yet: I only compared the server's files.
 
 ![A fight: what the monster is weak to, Use these puts five lines into GambitsRevamped, Take them out takes them back](../media/tactician-lines.gif)
 
@@ -22,7 +22,7 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 
 | Page | What is in it |
 |---|---|
-| [Install](Install) | What you need, how to install, update and remove |
+| [Install](Install) | What you need, how to install, update and remove, and your first lines |
 | [The Tactician](The-Tactician) | Every button and page of the tab: advice, lines, skillchains, your party, where to go next |
 | [Talk](Talk) | Your mates answer in party chat, and the people around you in /say |
 | [Conversations](Conversations) | What is said around you, in one list |
@@ -34,7 +34,7 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 
 ## Good to know
 
-- Only for XI Forever Offline v0.5.0.
+- For XI Forever Offline v0.5.0 and v0.5.7 (TO CONFIRM). Tactician has not run on a v0.5.7 server or in that game yet. I compared the server's files: what it uses is there and unchanged, and the files behind the advice are the same.
 - The lines need GambitsRevamped 0.2.5 or newer. Without it you get advice only, and the tab says so.
 - Only **New** mates get lines and Talk answers.
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
