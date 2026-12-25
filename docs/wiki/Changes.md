@@ -1,5 +1,10 @@
 # Changes
 
+## 0.2.14 for XI Forever v0.5.0 and v0.5.7 (TO CONFIRM)
+
+- Links opens the pages of GambitsRevamped and AP XI Radar in the TantaSuite wiki, which is not public yet. Before, one link went to the separate desktop program XI Radar.
+- The credits in the package are more complete: XI Forever's own Gambits for the clean-up of a chat line, XI Forever's rule for who answers a party line, and the players who wrote the levelling guides behind the camps.
+
 ## 0.2.13 for XI Forever v0.5.0 and v0.5.7 (TO CONFIRM)
 
 - This version does the same as 0.2.12. Only comments inside its files are shorter.

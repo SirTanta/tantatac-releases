@@ -1,6 +1,6 @@
 # Tactician (TantaTac): licence and credits
 
-TantaTac 0.2.13, TantaSuite edition. Author: SirTanta.
+TantaTac 0.2.14, TantaSuite edition. Author: SirTanta.
 
 ## Licence
 
@@ -13,7 +13,7 @@ TantaTac is free software under the **GNU General Public License, version 3 (GPL
 ```text
 TantaTac: notice and credits
 
-TantaTac 0.2.13. Author: SirTanta. TantaSuite edition.
+TantaTac 0.2.14. Author: SirTanta. TantaSuite edition.
 Copyright (c) 2026 SirTanta and the authors named below.
 
 TantaTac is free software under the GNU General Public License, version 3 (GPL-3.0). The full text is in LICENSE.
@@ -33,7 +33,9 @@ From GambitsRevamped by SirTanta (GPL-3.0), as it stood on 2026-12-22 (the build
                                                                         weapon skills are made readable as gown_wspick.lua does it
   server/tantatac/tactics/rules.lua         gown_wspick.lua             the list of weapon skills that are not there for damage
   client/tantatac/chatpkt.lua               gr_transport.lua            plain(): colour codes, time stamp and controls out of a line, and
-                                                                        the modes of player chat. New: auto-translate blocks dropped
+                                                                        the modes of player chat. New: auto-translate blocks dropped.
+                                                                        plain() began in transport.lua of Gambits, XI Forever
+                                                                        Offline's own add-on
 
 From XI Forever Offline v0.5.0 by the XI Forever dev team (GPL-3.0), which stands on Phoenix and LandSandBoat (both GPL-3.0).
 None of their files is changed or included. Out of them come facts, made into tables by a tool or copied by hand:
@@ -50,7 +52,9 @@ None of their files is changed or included. Out of them come facts, made into ta
                                             modules/custom/v2/wsrank.lua (W.estimate): P.blow is the same sum, written anew, with the kind
                                             of weapon added
   server/tantatac/tactics/camps.lua         modules/custom/lua/bots_camps_data.lua: the levelling camps, their levels, spots and dangers, shortened;
-                                            sql/zone_settings.sql: names of areas; scripts/globals/teleports/survival_guide_map.lua
+                                            sql/zone_settings.sql: names of areas; scripts/globals/teleports/survival_guide_map.lua.
+                                            Which camps there are goes back to levelling guides and camp lists that players wrote; their file
+                                            (modules/custom/tools/bots_camps_guides.py) does not name them. Thank you to whoever wrote one
   server/tantatac/tactics/skills.lua        data/weapon_skills.yaml with modules/era/data/weapon_skills.yaml: who can use which weapon skill
   server/tantatac/tactics/where.lua         modules/custom/lua/bots_hunt.lua (H.partyLevels, levelRange, GUARD_CAP, LOW_CAP) and
                                             modules/custom/lua/bots_camps.lua (what fits, what is safe, the weights): the same rule, written
@@ -62,6 +66,8 @@ None of their files is changed or included. Out of them come facts, made into ta
                                             themselves are read from the server's folder; none of them is in this package
   server/tantatac/tactics/people.lua        modules/custom/lua/bots.lua (requestCanCast), by way of atLevel in TantaSuite's core: is a spell
                                             of his level
+  server/tantatac/talk/know.lua             modules/custom/lua/bots.lua, bots_chat.lua (B.onParty) and alliance_calls.lua: when a player NPC answers
+                                            a party line. The same rule, written anew, so that two do not answer
   server/tantatac/tactics/facts.lua         modules/custom/v2/wsrank.lua (W.body): F.body reads the same numbers of a mate, written anew
 
 Copied from XI Forever's own code (GPL-3.0, credit kept in the file):
@@ -86,18 +92,11 @@ talk/know.lua, talk/say.lua, talk/near.lua, and of client/ all but chatpkt.lua (
 ollama.lua, links.lua, convo.lua,
 convo_page.lua, tools_model.lua and tools_page.lua included).
 
+Ashita, by atom0s and the Ashita team, runs the add-on. Nothing of it is in this package.
+
 No artwork, sound or game file of XI Forever or of the game is shipped. Final Fantasy XI belongs to Square Enix; this is an
 unofficial fan project.
 ```
-
-## Credits that belong to it as well
-
-These are not in the NOTICE file of 0.2.13 yet.
-
-- `client/tantatac/chatpkt.lua`: the function that cleans up a chat line began in `transport.lua` of **Gambits**, XI Forever Offline's own add-on, and came here by way of GambitsRevamped.
-- `server/tantatac/talk/know.lua`: when a player NPC answers a party line, so that Talk keeps back, follows `bots.lua`, `bots_chat.lua` and `alliance_calls.lua` of XI Forever Offline. The same rule, written anew.
-- `server/tantatac/tactics/camps.lua`: which camps there are goes back to levelling guides and camp lists written by players, by way of XI Forever Offline's table. Their files do not name the guides.
-- **Ashita**, by atom0s and the Ashita team, runs the add-on. Nothing of it is in the package.
 
 ## Not included
 
