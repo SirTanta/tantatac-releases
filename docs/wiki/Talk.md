@@ -18,6 +18,10 @@ Your New squad mates answer your own party lines with written lines and real num
 - **Last lines** shows the last five answers, above the examples. It appears once Talk is on.
 - **All conversations around you** opens Conversations.
 
+![Your mates speak up: switched on, and two of them do](../media/tactician-speak-up.gif)
+
+*A drawing with a made-up squad and fight, not a picture from the game.*
+
 | You ask | A mate answers with |
 |---|---|
 | "HP?", "MP?", "TP?" | their real numbers at that moment |

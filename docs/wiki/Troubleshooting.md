@@ -56,7 +56,7 @@ The messages below are taken from the add-on. I have seen almost none of them in
 
 **Talk went off by itself.** Squad chat was switched on again, or three lines in a row could not be said. The page says which, and the server log may say more.
 
-**Nobody answers a line.** Talk answers only greetings, thanks and questions like those listed under **They answer**. It keeps quiet for anything that may be an order or a request, for questions about you, the monster or another player, and for words it does not know. With a bot player in your party, begin with your mate's name.
+**Nobody answers a line.** Talk answers only greetings, thanks and questions like those listed under **Your mates answer**. It keeps quiet for anything that may be an order or a request, for questions about you, the monster or another player, and for words it does not know. With a bot player in your party, begin with your mate's name.
 
 **"I cannot tell right now."** The game did not give that number at that moment. They do not guess.
 
@@ -65,8 +65,9 @@ The messages below are taken from the add-on. I have seen almost none of them in
 | Message | What it means |
 |---|---|
 | Off. Switch it on to see what is said around you ... | Turn on **Show conversations**. |
-| Nothing heard yet. | The list, with the filter you chose, has no line. |
+| Nothing heard since you switched this on or logged in. ... | Nothing was said since then. |
+| Nothing of this kind. ... | There are lines, but none that the filter shows. Choose **All**. |
 
 ## The add-on does not show
 
-Check that **TantaSuite** is switched on under **OPTIONS**, **Addons** in the launcher, and that you pressed **Load** at TantaTac. If **Safe mode is on.** stands on **+ Add-ons**, press **Load my list**.
+Check that **TantaSuite_Core** and **TantaSuite_TantaTac** are ticked under **OPTIONS**, **Addons** in the launcher, and that you pressed **Load** at TantaTac. If **Safe mode is on.** stands on **+ Add-ons**, press **Load my list**.

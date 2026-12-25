@@ -2,7 +2,12 @@
 
 ## 0.2.6 for XI Forever v0.5.0
 
-- What Talk switches off comes back by itself: XI Forever's squad chat is on again when you switch Talk off, when Talk stops, when TantaTac is unloaded, in safe mode and when the TantaSuite window is closed for good. After a logout or a crash it comes back at your next login with TantaTac loaded. If you had squad chat off yourself, it stays off.
+- What Talk switches off comes back by itself: XI Forever's squad chat is on again when you switch Talk off, when Talk stops, when TantaTac is unloaded, in safe mode and when the TantaSuite window is closed for good. After a logout or a crash it comes back at your next login with TantaTac loaded. If you had squad chat off yourself, it stays off. If it does not come back at once, it is tried again.
+- **Turn squad chat on** is left for one case: squad chat was given back and is off again since.
+- A bot player keeps quiet in /say on "stay", "stop" and "escape": those are orders.
+- No second full stop behind the words of Gambits.
+
+There is no 0.2.5.
 
 ## 0.2.4 for XI Forever v0.5.0
 
@@ -10,18 +15,20 @@
 - When no written line fits, a model on your own PC may word the answer. Off at first. See [Chat services and your key](Chat-services-and-your-key).
 - The first page of the tab names what is switched off and would show something, with a button that switches it on. New rows: "Ask the squad" (the page is in the Gambits tab) and "Links". Conversations says why it is empty and holds every line Talk made somebody say.
 - A question to Gambits is shorter and may take longer, because the line to the server carries about two short packets a second. Weapon skills in call-outs are spelled as in the game ("Tachi: Yukikaze") and stand between the marks of an auto-translate phrase.
+- On the Talk page, "They answer" is now called "Your mates answer". The count of model requests there now also counts Ollama.
 
 ## 0.2.3 for XI Forever v0.5.0
 
-- Skillchain call-outs name two of your mates, also a Samurai or a Thief. You are named only when no two mates can make a chain that pays. The Skillchains page does the same.
+- Skillchain call-outs name two of your mates, also a Samurai or a Thief. You are named only when no two mates can make a chain that pays. The Skillchains page does the same. Chains with a Samurai or a Thief stand there as words. Call-outs also come with the gambit lines off, as long as Advice is on.
 - A tank mate closes a chain only when nobody else can.
 - Every page inside the tab is titled like the tab now: "Tactician - Talk", "Tactician - Skillchains" and so on.
-- On every page inside the tab a button "< Back" stands at the left beside the title.
+- On every page inside the tab a button "< Back" stands at the left beside the title. The small arrow at the right is gone.
 - A slow answer of Gambits is no fault any more: the page waits longer, asks less often, says it without red, and the words go with the answer or with the end of the fight.
 
 ## 0.2.2 for XI Forever v0.5.0
 
 - A line you leave out leaves Gambits at once, not up to 5 seconds later. The others pause with it and come back within 5 seconds.
+- A late answer from Gambits about lines you already took back no longer counts.
 
 ## 0.2.1 for XI Forever v0.5.0
 

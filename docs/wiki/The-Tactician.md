@@ -50,7 +50,7 @@ This part stands there only with a Gambits that can take lines. The lines are fo
 | Press on a line | Leaves it out, or puts it back. The two halves of a chain go together. |
 | Right button on a line, then **Not for ...** | Never proposes it for that sort of monster again. |
 
-A blue line is in. A grey line was left out or not taken, and says why at the right. A Gambits takes at most 4 lines for one mate and 12 in all. Every press is answered in the line under **Mode**, and every wait ends after 10 seconds.
+A blue line is in. A grey line was left out or not taken, and says why at the right. A Gambits takes at most 4 lines for one mate and 12 in all. Every press is answered in the line under **Mode**, and every wait ends: after 10 seconds, or 30 when it waits for Gambits.
 
 ### Features
 
@@ -93,6 +93,10 @@ The row **What the Tactician does** under **More** opens a page with a switch fo
 - **Guidance:** levelling camps that fit your party, your missions and your open quests. Only read.
 
 ### Skillchains
+
+![A chain is chosen for the next fight, and taken back](../media/tactician-skillchains.gif)
+
+*A drawing with a made-up squad and fight, not a picture from the game.*
 
 The best chain your mates can make, before a fight too. Press it in Suggest to have it go in with the next fight it suits. A chain you chose that is not the best one now stands under "Also chosen"; press it to take it back. Taken back in a fight, its lines go out of that fight too. Without Gambits 0.2.5 or newer it is advice only.
 

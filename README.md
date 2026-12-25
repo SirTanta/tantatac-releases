@@ -31,6 +31,8 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 - **People around you:** say hi to somebody in town, and they answer. I have not tried this in the game yet.
 - **Conversations:** what is said around you, in one list. Kept in memory only.
 
+Everything it does, every change since the last test build, and where each thing was tried: [release notes](RELEASE-NOTES-DRAFT.md).
+
 Every window, each with a moving picture: [the wiki](https://github.com/SirTanta/tantatac-releases/wiki).
 
 ## What you need
@@ -66,7 +68,7 @@ More: [Install](https://github.com/SirTanta/tantatac-releases/wiki/Install).
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
 - Samurai and Thief get the best skillchain as a tip or a call-out, not as a line.
 - What does the most is worked out from the server's files. It was not measured in a fight.
-- A line of your own that would waste a spell is only named. It is not skipped.
+- A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. Gambits does not take such lines yet.
 - No online chat service can be connected. A model on your own PC can be used through Ollama. That was tried against a pretend Ollama only, and a model can be wrong.
 - After a crash or a logout with Talk on, XI Forever's squad chat stays off until your next login with TantaTac loaded.
 

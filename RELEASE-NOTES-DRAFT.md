@@ -12,13 +12,101 @@ For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. TO CONFIRM: date, file name 
 
 *A drawing with a made-up squad and fight, not a picture from the game.*
 
-## What is new
+## Everything it does
 
-- **Squad chat comes back by itself.** What Talk switches off is on again when you switch Talk off, when Talk stops, when you unload the add-on and in safe mode. After a logout or a crash it comes back at your next login with the add-on loaded. If you had squad chat off yourself, it stays off.
-- **People around you can answer.** Target an NPC, an adventurer in town or a bot player, and say something in /say. Off at first. I have not tried this in the game yet.
-- **Skillchain call-outs name two of your mates,** also a Samurai or a Thief.
-- **What is switched off is named** on the first page, with a button that switches it on.
-- **A slow answer from Gambits is no fault any more.** The page waits longer and asks less often.
+This is the first release, so here is the whole list. The last column says where each thing has been tried. **Game** means I saw it in my own game, with an earlier test build. **Server** means this version passed it on a test server without the game window. **Pretend** means only in my offline tests, with a pretend game.
+
+### The monster
+
+| What | Tried |
+|---|---|
+| **Weak to, Resists, Heals from, Takes nothing from, Weapons, Never lands, Hard to land** for the monster you target while your squad fights it | Server |
+| **The glass** reads your target before a fight, the round arrow reads it again | Server, the click only Pretend |
+| **Watch for:** what its moves do, and what takes that off. On the page only | Pretend |
+| **Call-outs** in your own chat log when a fight begins, and when two of your mates are ready for a skillchain. Off at first | Game: one skillchain call-out |
+
+### Lines for your mates
+
+| What | Tried |
+|---|---|
+| **Mode:** Off, Suggest or Automatic. Suggest is the start value | Server, the click only Pretend |
+| **Use these, Take them out, Use the new ones, Not now, Show them.** Lines go into Gambits for this one fight and out again after it. Your own lines are never changed | Server, the clicks only Pretend |
+| Lines for nukes, for spells that weaken the monster, and for the two halves of a skillchain. At most 4 for one mate and 12 in all | Server: some of them. Pretend: the rest |
+| Leave one line out, or say **Not for ...** so it is never proposed for that sort of monster again. **Corrections** lists these, with Undo | Pretend |
+| **Gambit preview:** the lines to read and set up yourself. Nothing is sent | Pretend |
+| **Last fight:** what went out of the lines, and whether it held | Pretend |
+
+### Planning
+
+| What | Tried |
+|---|---|
+| **Skillchains:** the best chain your mates can make, before a fight too. Press it to have it go in with the next fight it suits | Server, the press only Pretend |
+| **You and your party:** how many of 100 blows land, your strongest weapon skill, spells worth casting, and the stats of the gear | Server |
+| **Where to go next:** your missions, camps for your levels, open quests, and the next step where the server's own scripts say it. Only read | Server |
+
+### Talk
+
+| What | Tried |
+|---|---|
+| **Talk:** your New mates answer your own party lines with written lines and real numbers: HP, MP, TP, buffs, what they do, what they need, who is out, what the monster is weak to. Off after every login | Server: one question. Pretend: the rest |
+| **Your mates speak up** when HP or MP is low or TP waits. Off at first | Game |
+| **People around you answer:** an NPC, an adventurer in town or a bot player you target answers your line in /say. Off at first | Server: who answers and the facts. Typing it in the game: not tried |
+| **Ollama on this PC** may word an answer when no written line fits. Off at first | Pretend |
+| **Conversations:** what is said around you in one list, with a filter. Kept in memory only. Off at first | Pretend |
+
+### Switches and the way back
+
+| What | Tried |
+|---|---|
+| **What the Tactician does** and **Features:** a switch for each thing. Off reads nothing and says nothing | Pretend |
+| **Ask the squad** and **Links** | Pretend |
+| Unloading takes every line out and gives XI Forever's squad chat back | Pretend. The lines going out: Server |
+
+## Everything that changed since 0.2.1
+
+0.2.1 is the test build I had in my own game. The versions between it and this one were 0.2.2, 0.2.3 and 0.2.4. There is no 0.2.5.
+
+### New
+
+- **People around you can answer** a line in /say. Off at first. (0.2.4)
+- **A model on your own PC** may word their answer through Ollama, only when no written line fits. Only a model that is loaded already is used. Off at first. (0.2.4)
+- **What is switched off is named** on the first page, with **Switch them on** and **Choose**. (0.2.4)
+- **Ask the squad** and **Links** are new rows. Ask the squad tells you where that page is in the Gambits tab. (0.2.4)
+- **Skillchains with a Samurai or a Thief** stand on the Skillchains page and are called out, as words. (0.2.3)
+
+### Changed
+
+- **Skillchain call-outs name two of your mates.** You are named only when no two mates can make a chain that pays. They also come with the gambit lines off, as long as Advice is on. (0.2.3)
+- **A tank mate closes a chain** only when nobody else can. (0.2.3)
+- **Every page inside the tab is titled like the tab,** for example "Tactician - Talk". (0.2.3)
+- **Weapon skills are spelled as in the game,** such as "Tachi: Yukikaze". In the chat log they stand between the marks of an auto-translate phrase. I have not seen those marks in the game yet. (0.2.4)
+- **Questions to Gambits are shorter and wait longer,** up to 30 seconds, and are repeated less often. (0.2.3, 0.2.4)
+- **Conversations** says why it is empty, and holds every line this add-on made somebody say. (0.2.4)
+- On the Talk page, "They answer" is now called "Your mates answer". (0.2.4)
+- The count of model requests on the Talk page now also counts Ollama. It holds numbers only, never your text. (0.2.4)
+
+### Fixed
+
+- **Squad chat comes back by itself.** What Talk switches off is on again when you switch Talk off, when Talk stops, when you unload the add-on and in safe mode. After a logout or a crash it comes back at your next login with the add-on loaded. If it does not come back at once, it is tried again. If you had squad chat off yourself, it stays off. (0.2.6)
+- **A line you leave out leaves Gambits at once,** not up to 5 seconds later. The other lines pause with it and come back within 5 seconds. (0.2.2)
+- **A slow Gambits is no longer shown as a fault in red,** and the words go away with its answer or the end of the fight. (0.2.3)
+- A late answer from Gambits about lines you already took back no longer counts. (0.2.2)
+- A bot player keeps quiet in /say on "stay", "stop" and "escape": those are orders. (0.2.6)
+- No second full stop behind the words of Gambits. (0.2.6)
+
+### Removed
+
+- The small arrow at the right of each page. **< Back** at the left takes its place. (0.2.3)
+- **Turn squad chat on** is no longer needed after each use of Talk. It is left for one case: squad chat was given back and is off again since. (0.2.6)
+
+## Not tried yet
+
+- This version has not been played in the game at all.
+- The clicks in the window. On the test server the lines went in and out without a window.
+- Whether a line changes what a mate would have cast anyway. On the test server a mate cast Stone with a Stone line in, but the monster was weak to earth, so they may have picked it by themselves.
+- Squad chat that comes back when you unload the add-on in the game. If your mates stay quiet, type `!squad chat on`.
+- A real Ollama, a real crowd in town, and how well the advice fits real fights.
+- A logout you did not ask for, such as a lost connection. Then you may be asked about squad chat at your next login.
 
 ## Known limits
 
@@ -28,9 +116,14 @@ For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. TO CONFIRM: date, file name 
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
 - Samurai and Thief get the best skillchain as a tip or a call-out, not as a line.
 - What does the most is worked out from the server's files. It was not measured in a fight.
-- A line of your own that would waste a spell is only named. It is not skipped.
+- A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. Gambits does not take such lines yet.
 - No online chat service can be connected. A model on your own PC can be used through Ollama. That was tried against a pretend Ollama only, and a model can be wrong.
 - After a crash or a logout with Talk on, XI Forever's squad chat stays off until your next login with TantaTac loaded.
+- Where to go next covers parties of about level 10 to 75. It does not know how to get there or whether you can get in.
+- A next step of a mission or quest is told only where the server's own script says it for certain. Else it says "not known".
+- Weapon skills that hang on a relic weapon, and bonuses of a full set of gear, are not known to it.
+- A line you switched off in Gambits stays off for that same monster while it lives.
+- Talk takes no orders and remembers nothing. People around you hear only /say, from the one you target, within 12 yalms.
 
 ## Report a problem
 

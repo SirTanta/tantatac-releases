@@ -40,7 +40,7 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
 - Samurai and Thief get the best skillchain as a tip or a call-out, not as a line.
 - What does the most is worked out from the server's files. It was not measured in a fight.
-- A line of your own that would waste a spell is only named. It is not skipped.
+- A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. Gambits does not take such lines yet.
 - No online chat service can be connected. A model on your own PC can be used through Ollama. That was tried against a pretend Ollama only, and a model can be wrong.
 - After a crash or a logout with Talk on, XI Forever's squad chat stays off until your next login with TantaTac loaded.
 

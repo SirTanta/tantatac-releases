@@ -6,7 +6,7 @@
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
 - Samurai and Thief get the best skillchain as a tip or a call-out, not as a line.
 - What does the most is worked out from the server's files. It was not measured in a fight.
-- A line of your own that would waste a spell is only named. It is not skipped.
+- A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. Gambits does not take such lines yet.
 - No online chat service can be connected. A model on your own PC can be used through Ollama. That was tried against a pretend Ollama only, and a model can be wrong.
 - After a crash or a logout with Talk on, XI Forever's squad chat stays off until your next login with TantaTac loaded.
 
@@ -16,6 +16,8 @@
 - People around you, and a model through Ollama.
 - Squad chat that comes back by itself when you unload the add-on, log out or after a crash. If your mates stay quiet, type `!squad chat on`.
 - How well the advice fits real fights.
+- A logout you did not ask for, such as a lost connection. Then you may be asked about squad chat at your next login.
+- The marks of an auto-translate phrase around weapon skills in the chat log.
 
 ## Good to know
 
