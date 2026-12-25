@@ -1,4 +1,4 @@
-# Tactician (TantaTac) 0.2.11 (alpha)
+# Tactician (TantaTac) 0.2.10 (alpha)
 
 Tactician is a tab in the TantaSuite window. It reads the monster you target and shows what that monster is weak to and what it resists. With Gambits it offers lines for your mates for this one fight, and takes them out again after it. It also lets your mates and the people around you answer when you talk to them. Your own character is never moved, and your own lines in Gambits are never changed.
 
@@ -6,7 +6,7 @@ In the setup it is called **TantaTac**, in the game its tab is called **Tacticia
 
 For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. TO CONFIRM: date, file name and SHA-256.
 
-> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.11. The version before it, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to Gambits and took them out again, and a mate answered in Talk. 0.2.11 adds two small fixes, tested offline only so far. I have not played either in the game yet.
+> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.10. The version before it, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to Gambits and took them out again, and a mate answered in Talk. 0.2.10 adds two small fixes, tested offline only so far. I have not played either in the game yet.
 
 ![Talk is switched on, three mates answer with their numbers, and Talk is switched off again](docs/media/tactician-talk.gif)
 
@@ -64,7 +64,7 @@ This is the first release, so here is the whole list. The last column says where
 
 ## Everything that changed since 0.2.1
 
-0.2.1 is the test build I had in my own game. The versions between it and this one were 0.2.2, 0.2.3, 0.2.4 and 0.2.6. There is no 0.2.5 and no 0.2.7 to 0.2.10.
+0.2.1 is the test build I had in my own game. The versions between it and this one were 0.2.2, 0.2.3, 0.2.4 and 0.2.6. There is no 0.2.5 and no 0.2.7 to 0.2.9.
 
 ### New
 
@@ -87,8 +87,8 @@ This is the first release, so here is the whole list. The last column says where
 
 ### Fixed
 
-- **A squad chat that is still off after an unload** is said on the first page in one line, with **Turn squad chat on** and **Leave it off**. Before, that stood only on the Talk page. Nothing is switched by itself there: it may be your own choice. (0.2.11)
-- **Ollama on this PC:** a model that is about to be let go is not asked any more, also in the seconds before midnight. (0.2.11)
+- **Squad chat is given back until it really reads as on.** Before, one lost line while the add-on was unloaded left it off until you pressed two buttons. Now the next load gives it back by itself. If you switch it off yourself while the add-on is not loaded, the next load may turn it on once. Switch it off again and it stays off. (0.2.10)
+- **Ollama on this PC:** a model that is about to be let go is not asked any more, also in the seconds before midnight. (0.2.10)
 - **Squad chat comes back by itself.** What Talk switches off is on again when you switch Talk off, when Talk stops, when you unload the add-on and in safe mode. After a logout or a crash it comes back at your next login with the add-on loaded. If it does not come back at once, it is tried again. If you had squad chat off yourself, it stays off. (0.2.6)
 - **A line you leave out leaves Gambits at once,** not up to 5 seconds later. The other lines pause with it and come back within 5 seconds. (0.2.2)
 - **A slow Gambits is no longer shown as a fault in red,** and the words go away with its answer or the end of the fight. (0.2.3)
@@ -99,7 +99,7 @@ This is the first release, so here is the whole list. The last column says where
 ### Removed
 
 - The small arrow at the right of each page. **< Back** at the left takes its place. (0.2.3)
-- The button **Check squad chat**. **Turn squad chat on** works with one press now, and is needed only when squad chat is still off after an unload. (0.2.6, 0.2.11)
+- **Turn squad chat on** is no longer needed after each use of Talk. The button shows only for a moment, while squad chat is not back yet. (0.2.6, 0.2.10)
 
 ## Not tried yet
 
@@ -108,7 +108,7 @@ This is the first release, so here is the whole list. The last column says where
 - Whether a line changes what a mate would have cast anyway. On the test server a mate cast Stone with a Stone line in, but the monster was weak to earth, so they may have picked it by themselves.
 - Squad chat that comes back when you unload the add-on in the game. If your mates stay quiet, type `!squad chat on`.
 - A real Ollama, a real crowd in town, and how well the advice fits real fights.
-- A logout you did not ask for, such as a lost connection. The first page should then say that squad chat is off, with a button that turns it on.
+- A logout you did not ask for, such as a lost connection. Squad chat should come back at your next login.
 
 ## Known limits
 
@@ -121,7 +121,7 @@ This is the first release, so here is the whole list. The last column says where
 - A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. Gambits does not take such lines yet.
 - No online chat service can be connected. A model on your own PC can be used through Ollama. That was tried against a pretend Ollama only, and a model can be wrong.
 - After a crash or a logout with Talk on, XI Forever's squad chat stays off until your next login with TantaTac loaded.
-- If squad chat is still off after TantaTac was unloaded, nothing is switched by itself. The first page says it, with **Turn squad chat on** and **Leave it off**.
+- If you switch squad chat off yourself while TantaTac is not loaded, the next load may turn it on once. Switch it off again and it stays off.
 - Where to go next covers parties of about level 10 to 75. It does not know how to get there or whether you can get in.
 - A next step of a mission or quest is told only where the server's own script says it for certain. Else it says "not known".
 - Weapon skills that hang on a relic weapon, and bonuses of a full set of gear, are not known to it.
