@@ -23,3 +23,9 @@
 - A next step of a mission or quest is told only where the server's own script says it for certain. Else it says "not known".
 - A line you switched off in Gambits stays off for that same monster while it lives.
 - Weapon skills that hang on a relic weapon, and bonuses of a full set of gear, are not known to it.
+
+## Report a problem
+
+Found a problem? Open an issue: https://github.com/SirTanta/tantatac-releases/issues
+
+Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
