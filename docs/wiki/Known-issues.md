@@ -12,7 +12,7 @@
 
 ## Not tried in the game yet
 
-- The clicks on **Use these**, **Take them out** and **Automatic**, and what a mate then casts.
+- The clicks on **Use these**, **Take them out** and **Automatic**. On a test server, without the game window, the lines went into Gambits and out again. Whether a line changes what a mate would have cast anyway is not proven there.
 - People around you, and a model through Ollama.
 - Squad chat that comes back by itself when you unload the add-on, log out or after a crash. If your mates stay quiet, type `!squad chat on`.
 - How well the advice fits real fights.

@@ -2,7 +2,7 @@
 
 **Knows what you are fighting and builds the gambits for it.** Version 0.2.6, for XI Forever Offline v0.5.0.
 
-> **This is an alpha.** With an earlier version I saw a skillchain call-out and mates who speak up in my own game. Reading monsters and handing lines to Gambits ran on a test server with version 0.2.1. This version, 0.2.6, was tested outside the game only.
+> **This is an alpha.** With an earlier version I saw a skillchain call-out and mates who speak up in my own game. This version, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to Gambits and took them out again, and a mate answered in Talk. I have not played this version in the game yet.
 
 ![A fight: what the monster is weak to, Use these puts five lines into Gambits, Take them out takes them back](../media/tactician-lines.gif)
 
