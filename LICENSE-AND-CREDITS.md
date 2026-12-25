@@ -6,7 +6,7 @@ TantaTac 0.2.15, TantaSuite edition. Author: SirTanta.
 
 TantaTac is free software under the **GNU General Public License, version 3 (GPL-3.0)**. It comes without any warranty. The full text is in [LICENSE](LICENSE).
 
-**The source code.** The source code of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download on the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself. TantaTac is written in Lua, and nothing of it is compiled. You may read, change and share it.
+**The source code.** The source code of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download on the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). It is under the GPL-3.0, like the release itself. TantaTac is written in Lua, and nothing of it is compiled. You may read, change and share it.
 
 ## Credits, as they stand in the NOTICE file of the package
 
