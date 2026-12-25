@@ -14,7 +14,7 @@ It shows advice for the monster **you target**, and nothing about any other: whi
 
 - **Off:** the Tactician reads nothing and changes nothing. Talk and Conversations have their own switches.
 - **Suggest:** you decide in each fight. This is the start value.
-- **Automatic:** the lines go in by themselves at the start of a fight and out after it. After **Take them out** or **Not now** nothing goes in on that monster until you press **Use these**, also when your squad fights another one in between. That ends when the monster is down, when you change areas, or when you switch the Tactician or the gambit lines off. Without Gambits 0.2.5 or newer a red line under **Mode** says why nothing goes in, and the lines stay advice.
+- **Automatic:** the lines go in by themselves at the start of a fight and out after it. After **Take them out** or **Not now** nothing goes in on that monster until you press **Use these**, also when your squad fights another one in between. That ends when the monster is down, when you change areas, or when you switch the Tactician or the gambit lines off. Without GambitsRevamped 0.2.5 or newer a red line under **Mode** says why nothing goes in, and the lines stay advice.
 
 Under the advice stands what is **switched off** and would show something. **Switch them on** switches all of it on, **Choose** opens the switches.
 
@@ -38,19 +38,19 @@ Rows such as **Weak to**, **Resists**, **Heals from**, **Takes nothing from**, *
 
 *A drawing with a made-up squad and fight, not a picture from the game.*
 
-This part stands there only with a Gambits that can take lines. The lines are for the monster most of your mates fight, whatever you target. Each reads like "Selh nukes with Blizzard" with a short reason at the right; hold the mouse on it for the whole reason.
+This part stands there only when your GambitsRevamped can take lines. In the window its tab is called **Gambits**, and the messages say Gambits too. Both mean GambitsRevamped, not XI Forever's own Gambits. The lines are for the monster most of your mates fight, whatever you target. Each reads like "Selh nukes with Blizzard" with a short reason at the right; hold the mouse on it for the whole reason.
 
 | On screen | What it does |
 |---|---|
 | **Use these** | Puts the chosen lines in for this fight. |
-| **Not now** | Puts the lines away until the next monster. Nothing goes to Gambits, also when the plan changes. |
+| **Not now** | Puts the lines away until the next monster. Nothing goes to GambitsRevamped, also when the plan changes. |
 | **Show them** | Brings them back. |
 | **Take them out** | Takes all of them out again, and they stay out in this fight until you press **Use these**. It stands there too when you target something else. |
 | **Use the new ones** | Puts in what was added since you said yes. |
 | Press on a line | Leaves it out, or puts it back. The two halves of a chain go together. |
 | Right button on a line, then **Not for ...** | Never proposes it for that sort of monster again. |
 
-A blue line is in. A grey line was left out or not taken, and says why at the right. A Gambits takes at most 4 lines for one mate and 12 in all. Every press is answered in the line under **Mode**, and every wait ends: after 10 seconds, or 30 when it waits for Gambits.
+A blue line is in. A grey line was left out or not taken, and says why at the right. GambitsRevamped takes at most 4 lines for one mate and 12 in all. Every press is answered in the line under **Mode**, and every wait ends: after 10 seconds, or 30 when it waits for GambitsRevamped.
 
 ### Features
 
@@ -67,7 +67,7 @@ A blue line is in. A grey line was left out or not taken, and says why at the ri
 
 ### Gambit preview
 
-Press a line to leave it out or take it back. The two halves of a chain go together. **Nothing is sent or saved**: use the list to set up your mates in Gambits yourself. Your choices last for one report.
+Press a line to leave it out or take it back. The two halves of a chain go together. **Nothing is sent or saved**: use the list to set up your mates in GambitsRevamped yourself. Your choices last for one report.
 
 ### Last fight and Corrections
 
@@ -98,7 +98,7 @@ The row **What the Tactician does** under **More** opens a page with a switch fo
 
 *A drawing with a made-up squad and fight, not a picture from the game.*
 
-The best chain your mates can make, before a fight too. Press it in Suggest to have it go in with the next fight it suits. A chain you chose that is not the best one now stands under "Also chosen"; press it to take it back. Taken back in a fight, its lines go out of that fight too. Without Gambits 0.2.5 or newer it is advice only.
+The best chain your mates can make, before a fight too. Press it in Suggest to have it go in with the next fight it suits. A chain you chose that is not the best one now stands under "Also chosen"; press it to take it back. Taken back in a fight, its lines go out of that fight too. Without GambitsRevamped 0.2.5 or newer it is advice only.
 
 ### You and your party
 
@@ -122,7 +122,7 @@ Your current missions, camps for your levels now and five levels on, and your op
 
 *A drawing with a made-up squad and fight, not a picture from the game.*
 
-**Links** opens a page in your browser when you press it. **Ask the squad** opens the page of that name in the Gambits tab. With a Gambits that does not know the call, the row says where to find it.
+**Links** opens a page in your browser when you press it. **Ask the squad** opens the page of that name in the Gambits tab. When your GambitsRevamped does not know the call, the row says where to find it.
 
 ## The window
 

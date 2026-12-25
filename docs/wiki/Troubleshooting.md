@@ -1,6 +1,6 @@
 # Troubleshooting
 
-The messages below are taken from the add-on. I have seen almost none of them in the game yet. Three dots mean that more words stand there on screen.
+The messages below are taken from the add-on. I have seen almost none of them in the game yet. Three dots mean that more words stand there on screen. Where a message says Gambits, it means GambitsRevamped.
 
 ## The Tactician
 
@@ -10,8 +10,8 @@ The messages below are taken from the add-on. I have seen almost none of them in
 | Waiting for a matching squad fight. | Your squad does not fight the monster you target. The glass reads it all the same. |
 | Your squad fights another monster. ... | Target the monster your squad fights to see its advice. |
 | Lines of ours are in for the monster your squad fights ... | They do not hang on your target. **Take them out** takes them out. |
-| Automatic puts no line in: Gambits is not loaded ... | Load Gambits, version 0.2.5 or newer. |
-| Automatic puts no line in: this Gambits cannot take lines yet ... | Your Gambits is older than 0.2.5. Install the newer TantaSuite package, or read the lines and set up your mates yourself. |
+| Automatic puts no line in: Gambits is not loaded ... | Load GambitsRevamped, version 0.2.5 or newer. |
+| Automatic puts no line in: this Gambits cannot take lines yet ... | Your GambitsRevamped is older than 0.2.5. Install the newer TantaSuite package, or read the lines and set up your mates yourself. |
 | Advice only: ... | The same, on **Suggest**. **Gambit preview** under **Features** shows the lines. |
 | Gambit lines are off. ... / Lines off | Choose **Suggest** or **Automatic** at **Mode**. |
 | Nothing that reads a monster is on ... | Switch something on under **What the Tactician does**. |
@@ -19,7 +19,7 @@ The messages below are taken from the add-on. I have seen almost none of them in
 | No answer from the server. Try again. | Nothing came within 10 seconds. |
 | The report did not arrive whole ... | Nothing of it is used, and the lines of this add-on are out. Press the glass to read it again. |
 | The fight is over (...). Your lists are as they were. | The reason stands in the brackets. |
-| Gambits runs none of your mates yet. Pick one there. | Choose in Gambits which mates it runs. |
+| Gambits runs none of your mates yet. Pick one there. | Choose in GambitsRevamped which mates it runs. |
 | No line is chosen. Press one to choose it. | Every line is left out. |
 | This changes what a line of yours does, so you decide ... | In Automatic, a line that passes over one of yours waits for your press. |
 | Gambits is slow to answer. It is asked again. | Nothing is wrong. It waits for its turn on the line to the server. |

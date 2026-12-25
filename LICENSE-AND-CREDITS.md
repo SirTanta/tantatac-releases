@@ -20,7 +20,7 @@ TantaTac is free software under the GNU General Public License, version 3 (GPL-3
 
 WHERE IT COMES FROM
 
-From Gambits Revamped by SirTanta (GPL-3.0), as it stood on 2026-12-22 (the build for 0.2.0):
+From GambitsRevamped by SirTanta (GPL-3.0), as it stood on 2026-12-22 (the build for 0.2.0):
 
   Our file                                  Their file                  What was taken, and what changed
   server/tantatac/tactics/foes.lua          gown_mobdata.lua            the lines of species and templates, without areas, general magic

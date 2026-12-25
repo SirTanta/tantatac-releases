@@ -1,5 +1,12 @@
 # Changes
 
+## 0.2.12 for XI Forever v0.5.0
+
+- With Ollama on this PC: an answer with accents, curved quotes, long dashes or the three-dot sign is said now, in plain letters ("café" becomes "cafe"). Before, most such answers were thrown away. An answer with a sign the game's chat cannot show is still not used, and you get the written line.
+- An accent you type in the game does not reach the model: it arrives as question marks. I found no source for the game's own accent codes, so I did not guess.
+
+There is no 0.2.11.
+
 ## 0.2.10 for XI Forever v0.5.0
 
 - Squad chat that Talk switched off is given back until it really reads as on. Before, one lost line while TantaTac was unloaded left XI Forever's squad chat off until you pressed two buttons. Now the next load gives it back by itself. If you switch squad chat off yourself while TantaTac is not loaded, the next load may turn it on once. Switch it off again and it stays off.
@@ -12,7 +19,7 @@ There is no 0.2.7, 0.2.8 or 0.2.9.
 - What Talk switches off comes back by itself: XI Forever's squad chat is on again when you switch Talk off, when Talk stops, when TantaTac is unloaded, in safe mode and when the TantaSuite window is closed for good. After a logout or a crash it comes back at your next login with TantaTac loaded. If you had squad chat off yourself, it stays off. If it does not come back at once, it is tried again.
 - **Turn squad chat on** is left for one case: squad chat was given back and is off again since.
 - A bot player keeps quiet in /say on "stay", "stop" and "escape": those are orders.
-- No second full stop behind the words of Gambits.
+- No second full stop behind the words of GambitsRevamped.
 
 There is no 0.2.5.
 
@@ -20,8 +27,8 @@ There is no 0.2.5.
 
 - **People around you answer:** target an NPC, an adventurer in town or a bot player and say something in /say. Off until you switch it on under **Talk**.
 - When no written line fits, a model on your own PC may word the answer. Off at first. See [Chat services and your key](Chat-services-and-your-key).
-- The first page of the tab names what is switched off and would show something, with a button that switches it on. New rows: "Ask the squad" (it opens that page in the Gambits tab, or says where it is with an older Gambits) and "Links". Conversations says why it is empty and holds every line Talk made somebody say.
-- A question to Gambits is shorter and may take longer, because the line to the server carries about two short packets a second. Weapon skills in call-outs are spelled as in the game ("Tachi: Yukikaze") and stand between the marks of an auto-translate phrase.
+- The first page of the tab names what is switched off and would show something, with a button that switches it on. New rows: "Ask the squad" (it opens that page in the Gambits tab, or says where it is with an older GambitsRevamped) and "Links". Conversations says why it is empty and holds every line Talk made somebody say.
+- A question to GambitsRevamped is shorter and may take longer, because the line to the server carries about two short packets a second. Weapon skills in call-outs are spelled as in the game ("Tachi: Yukikaze") and stand between the marks of an auto-translate phrase.
 - On the Talk page, "They answer" is now called "Your mates answer". The count of model requests there now also counts Ollama.
 
 ## 0.2.3 for XI Forever v0.5.0
@@ -30,30 +37,30 @@ There is no 0.2.5.
 - A tank mate closes a chain only when nobody else can.
 - Every page inside the tab is titled like the tab now: "Tactician - Talk", "Tactician - Skillchains" and so on.
 - On every page inside the tab a button "< Back" stands at the left beside the title. The small arrow at the right is gone.
-- A slow answer of Gambits is no fault any more: the page waits longer, asks less often, says it without red, and the words go with the answer or with the end of the fight.
+- A slow answer of GambitsRevamped is no fault any more: the page waits longer, asks less often, says it without red, and the words go with the answer or with the end of the fight.
 
 ## 0.2.2 for XI Forever v0.5.0
 
-- A line you leave out leaves Gambits at once, not up to 5 seconds later. The others pause with it and come back within 5 seconds.
-- A late answer from Gambits about lines you already took back no longer counts.
+- A line you leave out leaves GambitsRevamped at once, not up to 5 seconds later. The others pause with it and come back within 5 seconds.
+- A late answer from GambitsRevamped about lines you already took back no longer counts.
 
 ## 0.2.1 for XI Forever v0.5.0
 
-- **Gambits 0.2.5 or newer takes the lines.** TantaSuite 0.1.7-alpha1 has 0.2.8. Tested on the test server, not yet in the game.
-- On **Automatic**, lines that Gambits ended by itself go in again: a mate fell and was raised, a short pause, the next pull. What you took out stays out.
+- **GambitsRevamped 0.2.5 or newer takes the lines.** TantaSuite 0.1.7-alpha1 has 0.2.8. Tested on the test server, not yet in the game.
+- On **Automatic**, lines that GambitsRevamped ended by itself go in again: a mate fell and was raised, a short pause, the next pull. What you took out stays out.
 - From **Automatic** to **Suggest**, a line that still waits for its turn is asked first.
 - On **Suggest**, a line pressed out and in again waits for **Use these**.
-- If Gambits cannot let the lines go when you press **Off**, the page says so until they are out.
+- If GambitsRevamped cannot let the lines go when you press **Off**, the page says so until they are out.
 - Wrong words are gone: an empty red line on **Features**, "0 lines are in" while they are in, "your lists are fine" right after the gambit lines went off or on.
 - Talk: "Mira's HP?" is answered by Mira. Questions about you, the monster or somebody else get no mate's numbers. "Who is out of MP?" gets each mate's own number, and "WHM MP?" is answered by the White Mage.
 - The Talk page says why Talk is off, and your own `!squad chat` wins over Talk's.
 
 ## 0.2.0 for XI Forever v0.5.0
 
-- The Tactician tab shows its advice for **your own target** only. **Mode** (Off, Suggest, Automatic), **Use these** and the glass stand inside the new layout. Without a Gambits that takes lines, Automatic says so in red.
+- The Tactician tab shows its advice for **your own target** only. **Mode** (Off, Suggest, Automatic), **Use these** and the glass stand inside the new layout. When no GambitsRevamped is there that takes lines, Automatic says so in red.
 - New page **What the Tactician does:** gambit lines, advice, party help, call-outs and guidance, each on or off by itself.
 - **Skillchains** before a fight, **You and your party**, the gear of each one in stats, and **Where to go next**: camps, your missions and your open quests.
-- **Take them out** and **Not now** hold in that fight, also when an answer of Gambits comes late. **Fight advice** off and on again keeps **Mode** and **Gambit lines**.
+- **Take them out** and **Not now** hold in that fight, also when an answer of GambitsRevamped comes late. **Fight advice** off and on again keeps **Mode** and **Gambit lines**.
 - Talk answers a word like HP or element only in a question.
 - A report that arrives cut off is not used, and its lines go out.
 - New **Features** page: **Fight advice** (the same switch as Mode), and three views that are off at first: skillchains, callouts and a preview of the gambit lines.
@@ -87,7 +94,7 @@ Not released yet. An unofficial first test build. **It has not been played in th
 
 ### Known limits
 
-- The Gambits of that time did not take the lines: the tab said "Advice only".
+- The GambitsRevamped of that time did not take the lines: the tab said "Advice only".
 - Only New mates get lines and Talk answers.
 - Food, medicine and where to stand show only as tips in words. Rolls get no line and no tip.
 - Samurai and Thief get the best chain as a tip and no line. Magic bursts stay as they are.

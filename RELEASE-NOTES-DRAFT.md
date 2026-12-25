@@ -1,12 +1,14 @@
-# Tactician (TantaTac) 0.2.10 (alpha)
+# Tactician (TantaTac) 0.2.12 (alpha)
 
-Tactician is a tab in the TantaSuite window. It reads the monster you target and shows what that monster is weak to and what it resists. With Gambits it offers lines for your mates for this one fight, and takes them out again after it. It also lets your mates and the people around you answer when you talk to them. Your own character is never moved, and your own lines in Gambits are never changed.
+Tactician is a tab in the TantaSuite window. It reads the monster you target and shows what that monster is weak to and what it resists. With GambitsRevamped it offers lines for your mates for this one fight, and takes them out again after it. It also lets your mates and the people around you answer when you talk to them. Your own character is never moved, and your own lines in GambitsRevamped are never changed.
 
 In the setup it is called **TantaTac**, in the game its tab is called **Tactician**.
 
+The lines go to **GambitsRevamped**. In the window its tab is called **Gambits**, and the messages say Gambits too. Both mean GambitsRevamped, not XI Forever's own Gambits.
+
 For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. TO CONFIRM: date, file name and SHA-256.
 
-> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.10. The version before it, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to Gambits and took them out again, and a mate answered in Talk. 0.2.10 adds two small fixes, tested offline only so far. I have not played either in the game yet.
+> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.12. An earlier one, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. 0.2.12 adds three small fixes, tested offline only so far. I have not played either in the game yet.
 
 ![Talk is switched on, three mates answer with their numbers, and Talk is switched off again](docs/media/tactician-talk.gif)
 
@@ -30,7 +32,7 @@ This is the first release, so here is the whole list. The last column says where
 | What | Tried |
 |---|---|
 | **Mode:** Off, Suggest or Automatic. Suggest is the start value | Server, the click only Pretend |
-| **Use these, Take them out, Use the new ones, Not now, Show them.** Lines go into Gambits for this one fight and out again after it. Your own lines are never changed | Server, the clicks only Pretend |
+| **Use these, Take them out, Use the new ones, Not now, Show them.** Lines go into GambitsRevamped for this one fight and out again after it. Your own lines are never changed | Server, the clicks only Pretend |
 | Lines for nukes, for spells that weaken the monster, and for the two halves of a skillchain. At most 4 for one mate and 12 in all | Server: some of them. Pretend: the rest |
 | Leave one line out, or say **Not for ...** so it is never proposed for that sort of monster again. **Corrections** lists these, with Undo | Pretend |
 | **Gambit preview:** the lines to read and set up yourself. Nothing is sent | Pretend |
@@ -71,7 +73,7 @@ This is the first release, so here is the whole list. The last column says where
 - **People around you can answer** a line in /say. Off at first. (0.2.4)
 - **A model on your own PC** may word their answer through Ollama, only when no written line fits. Only a model that is loaded already is used. Off at first. (0.2.4)
 - **What is switched off is named** on the first page, with **Switch them on** and **Choose**. (0.2.4)
-- **Ask the squad** and **Links** are new rows. Ask the squad opens the page of that name in the Gambits tab. With an older Gambits it says where to find it. (0.2.4)
+- **Ask the squad** and **Links** are new rows. Ask the squad opens the page of that name in the Gambits tab. With an older GambitsRevamped it says where to find it. (0.2.4)
 - **Skillchains with a Samurai or a Thief** stand on the Skillchains page and are called out, as words. (0.2.3)
 
 ### Changed
@@ -80,7 +82,7 @@ This is the first release, so here is the whole list. The last column says where
 - **A tank mate closes a chain** only when nobody else can. (0.2.3)
 - **Every page inside the tab is titled like the tab,** for example "Tactician - Talk". (0.2.3)
 - **Weapon skills are spelled as in the game,** such as "Tachi: Yukikaze". In the chat log they stand between the marks of an auto-translate phrase. I have not seen those marks in the game yet. (0.2.4)
-- **Questions to Gambits are shorter and wait longer,** up to 30 seconds, and are repeated less often. (0.2.3, 0.2.4)
+- **Questions to GambitsRevamped are shorter and wait longer,** up to 30 seconds, and are repeated less often. (0.2.3, 0.2.4)
 - **Conversations** says why it is empty, and holds every line this add-on made somebody say. (0.2.4)
 - On the Talk page, "They answer" is now called "Your mates answer". (0.2.4)
 - The count of model requests on the Talk page now also counts Ollama. It holds numbers only, never your text. (0.2.4)
@@ -88,13 +90,14 @@ This is the first release, so here is the whole list. The last column says where
 ### Fixed
 
 - **Squad chat is given back until it really reads as on.** Before, one lost line while the add-on was unloaded left it off until you pressed two buttons. Now the next load gives it back by itself. If you switch it off yourself while the add-on is not loaded, the next load may turn it on once. Switch it off again and it stays off. (0.2.10)
+- **Ollama on this PC:** an answer with accents, curved quotes, long dashes or the three-dot sign is said now, in plain letters ("café" becomes "cafe"). Before, most such answers were thrown away. An answer with a sign the game's chat cannot show is still not used, and you get the written line. (0.2.12)
 - **Ollama on this PC:** a model that is about to be let go is not asked any more, also in the seconds before midnight. (0.2.10)
 - **Squad chat comes back by itself.** What Talk switches off is on again when you switch Talk off, when Talk stops, when you unload the add-on and in safe mode. After a logout or a crash it comes back at your next login with the add-on loaded. If it does not come back at once, it is tried again. If you had squad chat off yourself, it stays off. (0.2.6)
-- **A line you leave out leaves Gambits at once,** not up to 5 seconds later. The other lines pause with it and come back within 5 seconds. (0.2.2)
-- **A slow Gambits is no longer shown as a fault in red,** and the words go away with its answer or the end of the fight. (0.2.3)
-- A late answer from Gambits about lines you already took back no longer counts. (0.2.2)
+- **A line you leave out leaves GambitsRevamped at once,** not up to 5 seconds later. The other lines pause with it and come back within 5 seconds. (0.2.2)
+- **A slow GambitsRevamped is no longer shown as a fault in red,** and the words go away with its answer or the end of the fight. (0.2.3)
+- A late answer from GambitsRevamped about lines you already took back no longer counts. (0.2.2)
 - A bot player keeps quiet in /say on "stay", "stop" and "escape": those are orders. (0.2.6)
-- No second full stop behind the words of Gambits. (0.2.6)
+- No second full stop behind the words of GambitsRevamped. (0.2.6)
 
 ### Removed
 
@@ -113,19 +116,20 @@ This is the first release, so here is the whole list. The last column says where
 ## Known limits
 
 - Only for XI Forever Offline v0.5.0.
-- The lines need Gambits 0.2.5 or newer. Without it you get advice only, and the tab says so.
+- The lines need GambitsRevamped 0.2.5 or newer. Without it you get advice only, and the tab says so.
 - Only **New** mates get lines and Talk answers.
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
 - Samurai and Thief get the best skillchain as a tip or a call-out, not as a line.
 - What does the most is worked out from the server's files. It was not measured in a fight.
-- A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. Gambits does not take such lines yet.
+- A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. GambitsRevamped does not take such lines yet.
 - No online chat service can be connected. A model on your own PC can be used through Ollama. That was tried against a pretend Ollama only, and a model can be wrong.
+- An accent you type in the game does not reach the model: it arrives as question marks. I found no source for the game's own accent codes, so I did not guess.
 - After a crash or a logout with Talk on, XI Forever's squad chat stays off until your next login with TantaTac loaded.
 - If you switch squad chat off yourself while TantaTac is not loaded, the next load may turn it on once. Switch it off again and it stays off.
 - Where to go next covers parties of about level 10 to 75. It does not know how to get there or whether you can get in.
 - A next step of a mission or quest is told only where the server's own script says it for certain. Else it says "not known".
 - Weapon skills that hang on a relic weapon, and bonuses of a full set of gear, are not known to it.
-- A line you switched off in Gambits stays off for that same monster while it lives.
+- A line you switched off in GambitsRevamped stays off for that same monster while it lives.
 - Talk takes no orders and remembers nothing. People around you hear only /say, from the one you target, within 12 yalms.
 
 ## Report a problem

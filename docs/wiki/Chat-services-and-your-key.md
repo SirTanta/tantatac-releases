@@ -26,6 +26,8 @@ Choose it under **Talk**, **When no written line fits**, **Ollama on this PC**.
 - It needs [Ollama](https://ollama.com) running on your PC, with a model that is **loaded already**. The add-on never downloads, loads or unloads one.
 - "Hi", the hour, the place and quests always have written answers. The model is not asked for them.
 - An answer with a number, a name it was not given, or a word about quests, prices or directions is thrown away. Then, and after nine seconds, the written line is said. That stops the usual wrong claims, not every one: **a model can be wrong**.
+- Accents and curved quotes in an answer are said in plain letters. An answer with a sign the game's chat cannot show is not used.
+- An accent you type in the game does not reach the model: it arrives as question marks. I found no source for the game's own accent codes, so I did not guess.
 - I tried it against a pretend Ollama only. How good and how fast real answers are is not measured.
 
 ## Where your key goes

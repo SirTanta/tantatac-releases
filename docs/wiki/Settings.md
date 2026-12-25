@@ -22,6 +22,6 @@ The lines you leave out in the preview hold for one report, those you leave out 
 
 What is saved stands in `tantatac.lua` in your character's folder under `Ashita\config\addons\TantaSuite`. It is a plain file you can read and copy. While Talk is on, the same file also notes that Talk switched squad chat off, so that it can be turned on again after a crash.
 
-TantaTac writes nothing into your Gambits lists or your character's save by itself. One thing is changed by your click: **Talk** on switches XI Forever's own squad chat off. When Talk ends, in whatever way, it is switched on again. XI Forever keeps that switch with your character.
+TantaTac writes nothing into your GambitsRevamped lists or your character's save by itself. One thing is changed by your click: **Talk** on switches XI Forever's own squad chat off. When Talk ends, in whatever way, it is switched on again. XI Forever keeps that switch with your character.
 
 Theme, size and motion are TantaSuite's, behind the settings icon of the window.

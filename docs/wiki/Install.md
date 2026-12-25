@@ -7,7 +7,7 @@ The download is not public yet. These are the steps for the TantaSuite package.
 - XI Forever Offline v0.5.0, both the game and the server, on Windows. The setup does not install on another version.
 - TantaSuite 0.1.7. This add-on is a tab in its window and does not run without it.
 - New squad mates.
-- Gambits 0.2.5 or newer, if you want the lines. TantaSuite 0.1.7 has a newer one.
+- GambitsRevamped 0.2.5 or newer, if you want the lines. TantaSuite 0.1.7 has a newer one. In the window its tab is called **Gambits**, and the messages say Gambits too. Both mean GambitsRevamped, not XI Forever's own Gambits.
 
 ## Install
 
@@ -31,6 +31,6 @@ Close the game and the launcher. Start the setup from the newer package, keep **
 - **The last change:** start the setup again, open **More actions** and choose **Rollback**.
 - **Everything:** press **Back to how it was before TantaSuite** in the setup. It takes back all changes at once, after one yes.
 
-To stop only this add-on, open **+ Add-ons** in the TantaSuite window and press **Unload** at TantaTac. Its lines leave Gambits, and squad chat is on again if Talk had switched it off.
+To stop only this add-on, open **+ Add-ons** in the TantaSuite window and press **Unload** at TantaTac. Its lines leave GambitsRevamped, and squad chat is on again if Talk had switched it off.
 
 What is changed on your PC, and how each change is taken back, is on the page [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove) of the TantaSuite wiki (not public yet).

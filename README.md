@@ -2,17 +2,17 @@
 
 **Knows what you are fighting and builds the gambits for it.**
 
-A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.2.10, an alpha. The download is not public yet.
+A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.2.12, an alpha. The download is not public yet.
 
-> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.10. The version before it, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to Gambits and took them out again, and a mate answered in Talk. 0.2.10 adds two small fixes, tested offline only so far. I have not played either in the game yet.
+> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.12. An earlier one, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. 0.2.12 adds three small fixes, tested offline only so far. I have not played either in the game yet.
 
-![A fight: what the monster is weak to, Use these puts five lines into Gambits, Take them out takes them back](docs/media/tactician-lines.gif)
+![A fight: what the monster is weak to, Use these puts five lines into GambitsRevamped, Take them out takes them back](docs/media/tactician-lines.gif)
 
 *A drawing with a made-up squad and fight, not a picture from the game.*
 
 ## What it is
 
-Tactician is a tab in the TantaSuite window. It reads the monster you target and shows what that monster is weak to and what it resists. With Gambits it offers lines for your mates for this one fight, and takes them out again after it. It also lets your mates and the people around you answer when you talk to them. Your own character is never moved, and your own lines in Gambits are never changed.
+Tactician is a tab in the TantaSuite window. It reads the monster you target and shows what that monster is weak to and what it resists. With GambitsRevamped it offers lines for your mates for this one fight, and takes them out again after it. It also lets your mates and the people around you answer when you talk to them. Your own character is never moved, and your own lines in GambitsRevamped are never changed.
 
 In the setup it is called **TantaTac**, in the game its tab is called **Tactician**.
 
@@ -23,7 +23,7 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 ## What it does
 
 - **What it is weak to:** target a monster and read it, before the fight too.
-- **Lines for this fight:** "Selh nukes with Blizzard, weak to ice". Press **Use these** to put them into Gambits, or let **Automatic** do it. After the fight they are gone.
+- **Lines for this fight:** "Selh nukes with Blizzard, weak to ice". Press **Use these** to put them into GambitsRevamped, or let **Automatic** do it. After the fight they are gone.
 - **Skillchains:** the best chain your mates can make, and a call-out when two of them are ready.
 - **You and your party:** how well each of you hits this monster, and what the gear gives.
 - **Where to go next:** your missions, camps for your levels and your open quests.
@@ -40,7 +40,7 @@ Every window, each with a moving picture: [the wiki](https://github.com/SirTanta
 - XI Forever Offline v0.5.0, both the game and the server, on Windows. The setup does not install on another version.
 - TantaSuite 0.1.7. This add-on is a tab in its window and does not run without it.
 - New squad mates.
-- Gambits 0.2.5 or newer, if you want the lines. TantaSuite 0.1.7 has a newer one.
+- GambitsRevamped 0.2.5 or newer, if you want the lines. TantaSuite 0.1.7 has a newer one. In the window its tab is called **Gambits**, and the messages say Gambits too. Both mean GambitsRevamped, not XI Forever's own Gambits.
 
 ## Install
 
@@ -63,13 +63,14 @@ More: [Install](https://github.com/SirTanta/tantatac-releases/wiki/Install).
 ## Known limits
 
 - Only for XI Forever Offline v0.5.0.
-- The lines need Gambits 0.2.5 or newer. Without it you get advice only, and the tab says so.
+- The lines need GambitsRevamped 0.2.5 or newer. Without it you get advice only, and the tab says so.
 - Only **New** mates get lines and Talk answers.
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
 - Samurai and Thief get the best skillchain as a tip or a call-out, not as a line.
 - What does the most is worked out from the server's files. It was not measured in a fight.
-- A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. Gambits does not take such lines yet.
+- A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. GambitsRevamped does not take such lines yet.
 - No online chat service can be connected. A model on your own PC can be used through Ollama. That was tried against a pretend Ollama only, and a model can be wrong.
+- An accent you type in the game does not reach the model: it arrives as question marks. I found no source for the game's own accent codes, so I did not guess.
 - After a crash or a logout with Talk on, XI Forever's squad chat stays off until your next login with TantaTac loaded.
 - If you switch squad chat off yourself while TantaTac is not loaded, the next load may turn it on once. Switch it off again and it stays off.
 
