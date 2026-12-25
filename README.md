@@ -2,13 +2,13 @@
 
 **Knows what you are fighting and builds the gambits for it.**
 
-For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there).
+For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly).
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
 A free, unofficial add-on of TantaSuite. Version 0.2.15, an alpha. The download is **TantaSuite 0.1.8**, on the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
 
-> **What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. Nothing was played there. Nobody has played this version in the game yet.
+> **What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7.
 >
 > This is an alpha. On the test server Tactician 0.2.15 read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk: 61 checks in 3 tests, all passed on 25 December 2026. An earlier test build ran in my own game. There I saw a skillchain call-out and mates who speak up.
 
@@ -101,7 +101,7 @@ More: [Install](https://github.com/SirTanta/tantatac-releases/wiki/Install).
 
 ## Known limits
 
-- For XI Forever Offline v0.5.0 and v0.5.7 only. v0.5.8 is not supported. On v0.5.7 nothing was played yet: the server started with TantaSuite in it, and what Tactician uses there is unchanged in the files.
+- For XI Forever Offline v0.5.0 and v0.5.7 only. v0.5.8 is not supported. On v0.5.7 the server started with TantaSuite in it, and what Tactician uses there is unchanged in the files. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7.
 - The lines need GambitsRevamped 0.2.5 or newer. Without it you get advice only, and the tab says so.
 - Only **New** mates get lines and Talk answers.
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
@@ -135,7 +135,7 @@ Say that it is about Tactician, which version you have, what you did and what ha
 6. An independent review.
 7. Then play testing in the game.
 
-What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki. The play testing in the game is not done yet.
+What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki. The play testing in the game has only begun.
 
 ## Part of TantaSuite
 
