@@ -122,7 +122,7 @@ Your current missions, camps for your levels now and five levels on, and your op
 
 *A drawing with a made-up squad and fight, not a picture from the game.*
 
-**Links** opens a page in your browser when you press it. **Ask the squad** opens the page of that name in the Gambits tab. When your GambitsRevamped does not know the call, the row says where to find it.
+**Links** opens a page in your browser when you press it. Hold the mouse on a name to see its address. **Ask the squad** opens the page of that name in the Gambits tab. When your GambitsRevamped does not know the call, the row says where to find it.
 
 ## The window
 

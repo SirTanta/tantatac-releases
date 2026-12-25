@@ -2,9 +2,9 @@
 
 **Knows what you are fighting and builds the gambits for it.**
 
-For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. A free, unofficial add-on of TantaSuite. Version 0.2.14, an alpha. The download is not public yet.
+For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. A free, unofficial add-on of TantaSuite. Version 0.2.15, an alpha. The download is not public yet.
 
-> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.14, and I have not played it in the game yet. 0.2.12, which plays the same, passed its tests on a test server of XI Forever v0.5.0 without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. On v0.5.7 nothing of it has run yet: I only compared the server's files.
+> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.15, and I have not played it in the game yet. 0.2.12, which plays the same, passed its tests on a test server of XI Forever v0.5.0 without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. On v0.5.7 nothing of it has run yet: I only compared the server's files.
 
 ## What it is
 
@@ -114,9 +114,9 @@ More: [Known issues](https://github.com/SirTanta/tantatac-releases/wiki/Known-is
 
 ## Report a problem
 
-Found a problem? Open an issue: https://github.com/SirTanta/tantatac-releases/issues
+Found a problem? Open an issue: https://github.com/SirTanta/tantasuite-releases/issues (not public yet)
 
-Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
+Say that it is about Tactician, which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
 
 ## How each release is checked
 

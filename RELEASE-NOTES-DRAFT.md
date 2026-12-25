@@ -1,4 +1,4 @@
-# Tactician (TantaTac) 0.2.14 (alpha, pre-release)
+# Tactician (TantaTac) 0.2.15 (alpha, pre-release)
 
 Tactician is a tab in the TantaSuite window. It reads the monster you target and shows what that monster is weak to and what it resists. With GambitsRevamped it offers lines for your mates for this one fight, and takes them out again after it. It also lets your mates and the people around you answer when you talk to them. Your own character is never moved, and your own lines in GambitsRevamped are never changed.
 
@@ -8,7 +8,7 @@ The lines go to **GambitsRevamped**. In the window its tab is called **Gambits**
 
 For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. TO CONFIRM: the TantaSuite package it comes in, date, file name and SHA-256.
 
-> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.14, and I have not played it in the game yet. 0.2.12, which plays the same, passed its tests on a test server of XI Forever v0.5.0 without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. On v0.5.7 nothing of it has run yet: I only compared the server's files.
+> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.15, and I have not played it in the game yet. 0.2.12, which plays the same, passed its tests on a test server of XI Forever v0.5.0 without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. On v0.5.7 nothing of it has run yet: I only compared the server's files.
 
 ## Where it comes from
 
@@ -83,7 +83,7 @@ This is the first release, so here is the whole list. The last column says where
 
 ## Everything that changed since 0.2.1
 
-0.2.1 is the test build I had in my own game. The versions between it and this one were 0.2.2, 0.2.3, 0.2.4, 0.2.6, 0.2.10, 0.2.12 and 0.2.13. There is no 0.2.5, no 0.2.7 to 0.2.9 and no 0.2.11.
+0.2.1 is the test build I had in my own game. The versions between it and this one were 0.2.2, 0.2.3, 0.2.4, 0.2.6, 0.2.10, 0.2.12, 0.2.13 and 0.2.14. There is no 0.2.5, no 0.2.7 to 0.2.9 and no 0.2.11.
 
 ### New
 
@@ -97,7 +97,7 @@ This is the first release, so here is the whole list. The last column says where
 
 - **XI Forever v0.5.7 (TO CONFIRM)** is meant to work beside v0.5.0. The files behind the advice are the same in both. (0.2.13)
 - **Shorter comments** inside the files. (0.2.13)
-- **Links:** Links opens the pages of GambitsRevamped and AP XI Radar in the TantaSuite wiki, which is not public yet. Before, one link went to the separate desktop program XI Radar. (0.2.14)
+- **Links:** Links opens the pages of GambitsRevamped and AP XI Radar in the TantaSuite wiki, which is not public yet. Before, one link went to the separate desktop program XI Radar. (0.2.14) Hold the mouse on a name to see its address. (0.2.15)
 - **Credits:** The credits in the package are more complete: XI Forever's own Gambits for the clean-up of a chat line, XI Forever's rule for who answers a party line, and the players who wrote the levelling guides behind the camps. (0.2.14)
 - **Skillchain call-outs name two of your mates.** You are named only when no two mates can make a chain that pays. They also come with the gambit lines off, as long as Advice is on. (0.2.3)
 - **A tank mate closes a chain** only when nobody else can. (0.2.3)
@@ -157,9 +157,9 @@ This is the first release, so here is the whole list. The last column says where
 
 ## Report a problem
 
-Found a problem? Open an issue: https://github.com/SirTanta/tantatac-releases/issues
+Found a problem? Open an issue: https://github.com/SirTanta/tantasuite-releases/issues (not public yet)
 
-Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
+Say that it is about Tactician, which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
 
 ## How this release was checked
 

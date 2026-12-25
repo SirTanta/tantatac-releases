@@ -30,6 +30,6 @@
 
 ## Report a problem
 
-Found a problem? Open an issue: https://github.com/SirTanta/tantatac-releases/issues
+Found a problem? Open an issue: https://github.com/SirTanta/tantasuite-releases/issues (not public yet)
 
-Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
+Say that it is about Tactician, which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.

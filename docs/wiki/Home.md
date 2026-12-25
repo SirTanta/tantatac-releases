@@ -1,8 +1,8 @@
 # Tactician (TantaTac)
 
-**Knows what you are fighting and builds the gambits for it.** Version 0.2.14. For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**.
+**Knows what you are fighting and builds the gambits for it.** Version 0.2.15. For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**.
 
-> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.14, and I have not played it in the game yet. 0.2.12, which plays the same, passed its tests on a test server of XI Forever v0.5.0 without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. On v0.5.7 nothing of it has run yet: I only compared the server's files.
+> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.15, and I have not played it in the game yet. 0.2.12, which plays the same, passed its tests on a test server of XI Forever v0.5.0 without the game window: it read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk. On v0.5.7 nothing of it has run yet: I only compared the server's files.
 
 ## What it is
 

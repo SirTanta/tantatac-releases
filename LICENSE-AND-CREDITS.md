@@ -1,6 +1,6 @@
 # Tactician (TantaTac): licence and credits
 
-TantaTac 0.2.14, TantaSuite edition. Author: SirTanta.
+TantaTac 0.2.15, TantaSuite edition. Author: SirTanta.
 
 ## Licence
 
@@ -13,7 +13,7 @@ TantaTac is free software under the **GNU General Public License, version 3 (GPL
 ```text
 TantaTac: notice and credits
 
-TantaTac 0.2.14. Author: SirTanta. TantaSuite edition.
+TantaTac 0.2.15. Author: SirTanta. TantaSuite edition.
 Copyright (c) 2026 SirTanta and the authors named below.
 
 TantaTac is free software under the GNU General Public License, version 3 (GPL-3.0). The full text is in LICENSE.

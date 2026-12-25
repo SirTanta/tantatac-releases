@@ -1,5 +1,9 @@
 # Changes
 
+## 0.2.15 for XI Forever v0.5.0 and v0.5.7 (TO CONFIRM)
+
+- The page Links is shorter: the addresses no longer stand under the names. Hold the mouse on a name to see its address.
+
 ## 0.2.14 for XI Forever v0.5.0 and v0.5.7 (TO CONFIRM)
 
 - Links opens the pages of GambitsRevamped and AP XI Radar in the TantaSuite wiki, which is not public yet. Before, one link went to the separate desktop program XI Radar.
