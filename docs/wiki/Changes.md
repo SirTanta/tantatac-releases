@@ -13,7 +13,7 @@ There is no 0.2.5.
 
 - **People around you answer:** target an NPC, an adventurer in town or a bot player and say something in /say. Off until you switch it on under **Talk**.
 - When no written line fits, a model on your own PC may word the answer. Off at first. See [Chat services and your key](Chat-services-and-your-key).
-- The first page of the tab names what is switched off and would show something, with a button that switches it on. New rows: "Ask the squad" (the page is in the Gambits tab) and "Links". Conversations says why it is empty and holds every line Talk made somebody say.
+- The first page of the tab names what is switched off and would show something, with a button that switches it on. New rows: "Ask the squad" (it opens that page in the Gambits tab, or says where it is with an older Gambits) and "Links". Conversations says why it is empty and holds every line Talk made somebody say.
 - A question to Gambits is shorter and may take longer, because the line to the server carries about two short packets a second. Weapon skills in call-outs are spelled as in the game ("Tachi: Yukikaze") and stand between the marks of an auto-translate phrase.
 - On the Talk page, "They answer" is now called "Your mates answer". The count of model requests there now also counts Ollama.
 

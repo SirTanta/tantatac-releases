@@ -59,7 +59,7 @@ This is the first release, so here is the whole list. The last column says where
 | What | Tried |
 |---|---|
 | **What the Tactician does** and **Features:** a switch for each thing. Off reads nothing and says nothing | Pretend |
-| **Ask the squad** and **Links** | Pretend |
+| **Ask the squad** opens that page in the Gambits tab, **Links** opens a page in your browser | Pretend |
 | Unloading takes every line out and gives XI Forever's squad chat back | Pretend. The lines going out: Server |
 
 ## Everything that changed since 0.2.1
@@ -71,7 +71,7 @@ This is the first release, so here is the whole list. The last column says where
 - **People around you can answer** a line in /say. Off at first. (0.2.4)
 - **A model on your own PC** may word their answer through Ollama, only when no written line fits. Only a model that is loaded already is used. Off at first. (0.2.4)
 - **What is switched off is named** on the first page, with **Switch them on** and **Choose**. (0.2.4)
-- **Ask the squad** and **Links** are new rows. Ask the squad tells you where that page is in the Gambits tab. (0.2.4)
+- **Ask the squad** and **Links** are new rows. Ask the squad opens the page of that name in the Gambits tab. With an older Gambits it says where to find it. (0.2.4)
 - **Skillchains with a Samurai or a Thief** stand on the Skillchains page and are called out, as words. (0.2.3)
 
 ### Changed
