@@ -13,7 +13,7 @@ Your New squad mates answer your own party lines with written lines and real num
 - The **Talk** row (ON or OFF at its right), pressed to ON, switches XI Forever's own squad chat off, so it keeps quiet. Nothing is typed in your chat line for that. Only when you unload the add-on is `!squad chat on` typed once for you. Talk answers only after the switch reads back as off.
 - Pressed to OFF, Talk stops, and squad chat is on again if Talk had switched it off. The same happens when Talk stops by itself, when you unload TantaTac and in safe mode. After a logout or a crash it comes back at your next login.
 - The line under the switch says who answers now, or that squad chat is off.
-- **Check squad chat** appears for a moment when squad chat is not back yet. It is tried again by itself; the button only asks sooner. Then **Turn squad chat on** appears if it is still off.
+- **Turn squad chat on** and **Leave it off** stand here and on the first page when squad chat is still off after TantaTac was unloaded. That may be your own choice, so nothing is switched by itself. The first turns it on and keeps trying until it is on. The second ends the question for good.
 - **Your mates speak up**, off at first: one short line when a mate's HP or MP is low, or their TP waits unused in a fight. At most one line of a mate in two minutes and four of all in ten. Only while Talk is on. This choice is kept.
 - **Last lines** shows the last five answers, above the examples. It appears once Talk is on.
 - **All conversations around you** opens Conversations.

@@ -2,9 +2,9 @@
 
 **Knows what you are fighting and builds the gambits for it.**
 
-A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.2.10, an alpha. The download is not public yet.
+A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.2.11, an alpha. The download is not public yet.
 
-> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.10. The version before it, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to Gambits and took them out again, and a mate answered in Talk. 0.2.10 adds two small fixes, tested offline only so far. I have not played either in the game yet.
+> **This is an alpha.** I have used an earlier test build in my own game, and saw a skillchain call-out and mates who speak up there. This version is 0.2.11. The version before it, 0.2.6, passed its tests on a test server without the game window: it read a monster, handed its lines to Gambits and took them out again, and a mate answered in Talk. 0.2.11 adds two small fixes, tested offline only so far. I have not played either in the game yet.
 
 ![A fight: what the monster is weak to, Use these puts five lines into Gambits, Take them out takes them back](docs/media/tactician-lines.gif)
 
@@ -71,7 +71,7 @@ More: [Install](https://github.com/SirTanta/tantatac-releases/wiki/Install).
 - A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. Gambits does not take such lines yet.
 - No online chat service can be connected. A model on your own PC can be used through Ollama. That was tried against a pretend Ollama only, and a model can be wrong.
 - After a crash or a logout with Talk on, XI Forever's squad chat stays off until your next login with TantaTac loaded.
-- If you switch squad chat off yourself while TantaTac is not loaded, the next load may turn it on once. Switch it off again and it stays off.
+- If squad chat is still off after TantaTac was unloaded, nothing is switched by itself. The first page says it, with **Turn squad chat on** and **Leave it off**.
 
 More: [Known issues](https://github.com/SirTanta/tantatac-releases/wiki/Known-issues).
 
