@@ -9,6 +9,7 @@
 - A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. Gambits does not take such lines yet.
 - No online chat service can be connected. A model on your own PC can be used through Ollama. That was tried against a pretend Ollama only, and a model can be wrong.
 - After a crash or a logout with Talk on, XI Forever's squad chat stays off until your next login with TantaTac loaded.
+- If you switch squad chat off yourself while TantaTac is not loaded, the next load may turn it on once. Switch it off again and it stays off.
 
 ## Not tried in the game yet
 
@@ -16,7 +17,7 @@
 - People around you, and a model through Ollama.
 - Squad chat that comes back by itself when you unload the add-on, log out or after a crash. If your mates stay quiet, type `!squad chat on`.
 - How well the advice fits real fights.
-- A logout you did not ask for, such as a lost connection. Then you may be asked about squad chat at your next login.
+- A logout you did not ask for, such as a lost connection. Squad chat should come back at your next login.
 - The marks of an auto-translate phrase around weapon skills in the chat log.
 
 ## Good to know

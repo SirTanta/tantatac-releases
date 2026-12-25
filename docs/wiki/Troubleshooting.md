@@ -46,8 +46,8 @@ The messages below are taken from the add-on. I have seen almost none of them in
 | Talk stays off: the settings file could not be written ... | Talk notes there that it switches squad chat off, so it did not begin. Squad chat is as it was. Check the disk and the file, then press **Talk** again. |
 | This part did not load. Install TantaTac again. | The Talk part is missing or damaged on the server side. Install TantaTac again and start the game anew. |
 | Talk stopped: ... | Talk ended by itself, for the reason that stands there. Press **Talk** to switch it on again. |
-| Talk off. Squad chat was off at the last check. | Talk gave squad chat back once, and it is off since. Press **Turn squad chat on** if you want it. |
-| Talk off. Squad chat was given back and is off since. Your own choice? Then leave it. | Talk gave squad chat back when it was unloaded, and it reads as off now. Your own choice? Then leave it. Else press **Check squad chat**. |
+| Talk off. Squad chat was off at the last check. | It is tried again by itself. **Turn squad chat on** does it at once. |
+| Talk off. Squad chat is not back yet. It is tried again by itself. | Nothing to do. **Check squad chat** asks sooner. |
 | Could not clear the saved squad chat note. It may return after reload. | The settings file could not be written. Squad chat itself is fine. |
 | No word from the server about "Your mates speak up". | Press the row again. With Talk off nobody speaks up. |
 | Nobody has answered yet. | There is no answer to show yet. |

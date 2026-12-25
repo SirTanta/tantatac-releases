@@ -1,5 +1,12 @@
 # Changes
 
+## 0.2.10 for XI Forever v0.5.0
+
+- Squad chat that Talk switched off is given back until it really reads as on. Before, one lost line while TantaTac was unloaded left XI Forever's squad chat off until you pressed two buttons. Now the next load gives it back by itself. If you switch squad chat off yourself while TantaTac is not loaded, the next load may turn it on once. Switch it off again and it stays off.
+- With Ollama on this PC: a model that is about to be let go is not asked any more, also in the seconds before midnight.
+
+There is no 0.2.7, 0.2.8 or 0.2.9.
+
 ## 0.2.6 for XI Forever v0.5.0
 
 - What Talk switches off comes back by itself: XI Forever's squad chat is on again when you switch Talk off, when Talk stops, when TantaTac is unloaded, in safe mode and when the TantaSuite window is closed for good. After a logout or a crash it comes back at your next login with TantaTac loaded. If you had squad chat off yourself, it stays off. If it does not come back at once, it is tried again.
