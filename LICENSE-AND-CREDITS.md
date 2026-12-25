@@ -1,6 +1,6 @@
 # Tactician (TantaTac): licence and credits
 
-TantaTac 0.2.6, TantaSuite edition. Author: SirTanta.
+TantaTac 0.2.13, TantaSuite edition. Author: SirTanta.
 
 ## Licence
 
@@ -13,7 +13,7 @@ TantaTac is free software under the **GNU General Public License, version 3 (GPL
 ```text
 TantaTac: notice and credits
 
-TantaTac 0.2.6. Author: SirTanta. TantaSuite edition.
+TantaTac 0.2.13. Author: SirTanta. TantaSuite edition.
 Copyright (c) 2026 SirTanta and the authors named below.
 
 TantaTac is free software under the GNU General Public License, version 3 (GPL-3.0). The full text is in LICENSE.
@@ -89,6 +89,15 @@ convo_page.lua, tools_model.lua and tools_page.lua included).
 No artwork, sound or game file of XI Forever or of the game is shipped. Final Fantasy XI belongs to Square Enix; this is an
 unofficial fan project.
 ```
+
+## Credits that belong to it as well
+
+These are not in the NOTICE file of 0.2.13 yet.
+
+- `client/tantatac/chatpkt.lua`: the function that cleans up a chat line began in `transport.lua` of **Gambits**, XI Forever Offline's own add-on, and came here by way of GambitsRevamped.
+- `server/tantatac/talk/know.lua`: when a player NPC answers a party line, so that Talk keeps back, follows `bots.lua`, `bots_chat.lua` and `alliance_calls.lua` of XI Forever Offline. The same rule, written anew.
+- `server/tantatac/tactics/camps.lua`: which camps there are goes back to levelling guides and camp lists written by players, by way of XI Forever Offline's table. Their files do not name the guides.
+- **Ashita**, by atom0s and the Ashita team, runs the add-on. Nothing of it is in the package.
 
 ## Not included
 
