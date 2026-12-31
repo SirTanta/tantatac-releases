@@ -2,21 +2,35 @@
 
 **Knows what you are fighting and builds the gambits for it.**
 
-For XI Forever Offline **v0.5.0** and **v0.5.7**.
+For XI Forever Offline **v0.5.10**. It also installs on v0.5.0 and v0.5.7. Please stay on v0.5.10 for now: on a later version Setup changes nothing and says so.
 
-**v0.5.7: do not update past it yet. v0.5.8 is not supported.**
+A free, unofficial add-on of TantaSuite. Version 0.2.16, a preview. The download is **TantaSuite 0.2.0**, on the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
 
-A free, unofficial add-on of TantaSuite. Version 0.2.15, an alpha. The download is **TantaSuite 0.1.8**, on the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
-
-> **What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it.
->
-> This is an alpha. On the test server Tactician 0.2.15 read a monster, handed its lines to GambitsRevamped and took them out again, and a mate answered in Talk: 61 checks in 3 tests, all passed on 25 December 2026. An earlier test build ran in my own game. There I saw a skillchain call-out and mates who speak up.
+**What was tested.** More than 1,200 automatic tests of Tactician pass. On a test server with v0.5.10 (with the build just before this one, whose server files are the same): orders through Tactician, with nobody Active and with everybody Active, and XI Forever's own orders back after switching mine off. No AI service was tried with a real key or account. Nothing of this version was tested on v0.5.0 or v0.5.7. I have played TantaSuite 0.2.0 and fought with it in my game; the pictures here show its menus.
 
 ## What it is
 
 Tactician is a tab in the TantaSuite window. It reads the monster you target and shows what that monster is weak to and what it resists. With GambitsRevamped it offers lines for your mates for this one fight, and takes them out again after it. It also lets your mates and the people around you answer when you talk to them. Your own character is never moved, and your own lines in GambitsRevamped are never changed.
 
 In the setup it is called **TantaTac**, in the game its tab is called **Tactician**.
+
+## In the game
+
+![The Tactician tab, with the Orders switch, Mode and the pages under More.](docs/img/tactician-tab.webp)
+
+*The Tactician tab, with the Orders switch, Mode and the pages under More.*
+
+![The Talk page in its Advanced view.](docs/img/tactician-talk.webp)
+
+*The Talk page in its Advanced view.*
+
+![Ask the squad: pick who it is for and press what you need.](docs/img/ask-the-squad.webp)
+
+*Ask the squad: pick who it is for and press what you need.*
+
+![Choosing who answers, with the cost and where your words go.](docs/img/tactician-ai-service.webp)
+
+*Choosing who answers, with the cost and where your words go.*
 
 ## TantaSuite, all in one, and every add-on
 
@@ -78,9 +92,11 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 - **Skillchains:** the best chain your mates can make, and a call-out when two of them are ready.
 - **You and your party:** how well each of you hits this monster, and what the gear gives.
 - **Where to go next:** your missions, camps for your levels and your open quests.
+- **Ask the squad:** a small window with buttons for buffs, cures and travel.
+- **Orders:** on at first. Tactician takes your orders in party chat, also as a sentence.
 - **Talk:** ask "MP?" in party chat and a mate answers with real numbers.
 - **People around you:** say hi to somebody in town, and they answer. I have not tried this in the game yet.
-- **Conversations:** what is said around you, in one list. Kept in memory only.
+- **Conversations:** what is said around you, in one list. The newest 30 lines of each person; older ones go into your Talk vault if it is on.
 
 Everything it does, every change since the last test build, and where each thing was tried: [release notes](https://github.com/SirTanta/tantatac-releases/releases).
 
@@ -88,10 +104,10 @@ Every window, each with a moving picture: [the wiki](https://github.com/SirTanta
 
 ## What you need
 
-- XI Forever Offline v0.5.0 or v0.5.7, the game and the server of the same version, on Windows. The setup does not install on another version. Stay on the version you have: the Update button of XI Forever's launcher takes v0.5.8, which is not supported.
-- TantaSuite 0.1.8, from its [release page](https://github.com/SirTanta/tantasuite-releases/releases). This add-on is a tab in its window and does not run without it.
+- XI Forever Offline v0.5.10 (also installs on v0.5.0 and v0.5.7), the game and the server of the same version, on Windows. The setup does not install on a later version. Stay on v0.5.10 for now.
+- TantaSuite 0.2.0, from its [release page](https://github.com/SirTanta/tantasuite-releases/releases). This add-on is a tab in its window and does not run without it.
 - New squad mates.
-- GambitsRevamped 0.2.5 or newer, if you want the lines. TantaSuite 0.1.8 has 0.2.19. In the window its tab is called **Gambits**, and the messages say Gambits too. Both mean GambitsRevamped, not XI Forever's own Gambits.
+- GambitsRevamped 0.2.5 or newer, if you want the lines. TantaSuite 0.2.0 has 0.2.20. Its tab in the window is called **GambitsRevamped**.
 
 ## Install
 
@@ -114,23 +130,25 @@ More: [Install](https://github.com/SirTanta/tantatac-releases/wiki/Install).
 
 ## Known limits
 
-- For XI Forever Offline v0.5.0 and v0.5.7 only. v0.5.8 is not supported. On v0.5.7 the server started with TantaSuite in it, and what Tactician uses there is unchanged in the files.
+- Made for XI Forever Offline v0.5.10. It also installs on v0.5.0 and v0.5.7, where this version was not tested.
 - The lines need GambitsRevamped 0.2.5 or newer. Without it you get advice only, and the tab says so.
 - Only **New** mates get lines and Talk answers.
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
 - Samurai and Thief get the best skillchain as a tip or a call-out, not as a line.
 - What does the most is worked out from the server's files. It was not measured in a fight.
 - A line of your own that would waste a spell, and a better Threnody for a Bard, are only named. GambitsRevamped does not take such lines yet.
-- No online chat service can be connected. A model on your own PC can be used through Ollama. That was tried against a pretend Ollama only, and a model can be wrong.
-- An accent you type in the game does not reach the model: it arrives as question marks. I found no source for the game's own accent codes, so I did not guess.
+- A model can be wrong. With an online service chosen, your words leave your PC.
+- A letter with an accent that you type reaches Ollama as that letter.
+- Tactician does not count a Rune Fencer as a tank or a Scholar as a healer.
+- I have not tried any AI service with a real key or account.
 - After a crash or a logout with Talk on, XI Forever's squad chat stays off until your next login with TantaTac loaded.
 - If you switch squad chat off yourself while TantaTac is not loaded, the next load may turn it on once. Switch it off again and it stays off.
 
 More: [Known issues](https://github.com/SirTanta/tantatac-releases/wiki/Known-issues).
 
-## Your key
+## Your key and AI service
 
-**This version asks for no key and connects to no online service.** Everything stays on your PC. More: [Chat services and your key](https://github.com/SirTanta/tantatac-releases/wiki/Chat-services-and-your-key).
+Answers from a model are **off until you choose a service** on the **AI service** page: Ollama on your own PC, OpenRouter free models, DeepSeek, MiniMax, OpenCode Go, the OpenAI API or your ChatGPT plan. Online services use your own key or plan. Paid use costs money, and your words go to the service you choose. Read what the page says about a service before you pick it; OpenCode Go says it is made for coding agents, so your account there could be limited. More: [Chat services and your key](https://github.com/SirTanta/tantatac-releases/wiki/Chat-services-and-your-key).
 
 ## Report a problem
 
@@ -148,7 +166,7 @@ Say that it is about Tactician, which version you have, what you did and what ha
 6. An independent review.
 7. Then play testing in the game.
 
-What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki. The play testing in the game has only begun.
+What this version has really passed is on the page [Known issues](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).
 
 ## One person
 
